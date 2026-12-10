@@ -32,7 +32,7 @@ jobs:
       - name: Install CI tools
         run: |
           sudo apt update
-          sudo apt install -y just pre-commit
+          sudo apt install -y just pre-commit "ros-${ROS_DISTRO}-ament-clang-format"
 
       - name: Install dependencies
         run: just deps
